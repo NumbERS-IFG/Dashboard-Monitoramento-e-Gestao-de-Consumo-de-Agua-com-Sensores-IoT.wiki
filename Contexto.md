@@ -1,4 +1,6 @@
 ## Apresentação / Justificativa
+![368695829-760a33a5-d763-4e31-8f08-e71199aa198c](https://github.com/user-attachments/assets/4ee99dd2-2162-45d7-8a1f-6cfd8230ac31)
+
 
 ### Contexto
 
